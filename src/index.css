@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 220 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    --primary: 199 89% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 60% 94%;
+    --secondary-foreground: 30 50% 25%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 16 80% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 199 89% 38%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --ocean-deep: 199 89% 28%;
+    --ocean-light: 195 70% 55%;
+    --sand: 38 50% 85%;
+    --sand-light: 40 40% 93%;
+    --coral: 16 80% 58%;
+    --sunset: 28 90% 55%;
+    --palm: 155 50% 35%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 220 30% 8%;
+    --foreground: 40 33% 95%;
+    --card: 220 30% 12%;
+    --card-foreground: 40 33% 95%;
+    --popover: 220 30% 12%;
+    --popover-foreground: 40 33% 95%;
+    --primary: 199 89% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 20% 18%;
+    --secondary-foreground: 30 40% 85%;
+    --muted: 220 20% 18%;
+    --muted-foreground: 215 16% 65%;
+    --accent: 16 80% 58%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 199 89% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-ocean {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--ocean-deep)), hsl(var(--ocean-light)));
+  }
+
+  .bg-gradient-ocean {
+    background-image: linear-gradient(135deg, hsl(var(--ocean-deep)), hsl(var(--primary)));
+  }
+
+  .bg-gradient-sunset {
+    background-image: linear-gradient(135deg, hsl(var(--sunset)), hsl(var(--coral)));
+  }
+
+  .bg-sand-pattern {
+    background-color: hsl(var(--sand-light));
+    background-image: radial-gradient(circle at 20% 50%, hsl(var(--sand) / 0.3) 0%, transparent 50%);
+  }
+}

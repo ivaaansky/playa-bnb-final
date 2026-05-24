@@ -1,0 +1,1 @@
+UPDATE properties SET images = ARRAY['https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1200&q=80&auto=format&fit=crop','https://images.unsplash.com/photo-1600585152915-d208bec867a1?w=1200&q=80&auto=format&fit=crop','https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200&q=80&auto=format&fit=crop'] WHERE id = 'b1000001-0001-0000-0000-000000000001';

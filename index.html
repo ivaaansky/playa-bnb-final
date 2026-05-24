@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <title>PlayasManabí — Alquiler vacacional en Manabí</title>
+    <meta name="description" content="Encuentra alojamientos en las mejores playas de Manabí, Ecuador." />
+    <meta name="author" content="PlayasManabí" />
+
+    <meta property="og:title" content="PlayasManabí — Alquiler vacacional en Manabí" />
+    <meta property="og:description" content="Encuentra alojamientos en las mejores playas de Manabí, Ecuador." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/placeholder.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@PlayasManabi" />
+    <meta name="twitter:image" content="/placeholder.svg" />
+  </head>
+
+  <body>
+    <script type="text/javascript">
+      // Single Page Apps for GitHub Pages — decodifica la ruta reescrita por 404.html
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) {
+            return s.replace(/~and~/g, '&');
+          }).join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
